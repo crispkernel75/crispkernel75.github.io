@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>m豆传媒的免费版在线看网页入口_官方网页版观看指引_免费在线浏览入口说明</title>
+<meta name="description" content="m豆传媒的免费版在线看网页入口官方说明页，介绍网页端免费观看方式、内容分类、常见问题与使用须知，帮助用户快速找到正规在线浏览入口。">
+<meta name="keywords" content="m豆传媒的免费版在线看网页入口,m豆传媒,免费版在线看,网页入口">
+<meta name="author" content="m豆传媒">
+<meta property="og:title" content="m豆传媒的免费版在线看网页入口_官方网页版观看指引">
+<meta property="og:description" content="m豆传媒免费版在线看网页入口官方说明，介绍网页端访问方式、内容分类与使用须知。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1348a3;
+  --brand-soft:#e8f1ff;
+  --accent:#ff7a45;
+  --ink:#1a1f2b;
+  --ink-2:#3d4759;
+  --ink-3:#67718a;
+  --line:#dde4f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(24,50,102,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.6vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.6vw,1.75rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark)}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem}
+.nav-links{display:flex;gap:.3rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav-links a{padding:.4rem .7rem;border-radius:8px;color:var(--ink-2);font-size:.95rem}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;
+  padding:.55rem 1.05rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  transition:background .18s,transform .18s,box-shadow .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-dark)}
+.btn-ghost:hover,.btn-ghost:focus{background:#d6e6ff;text-decoration:none}
+.menu-toggle{display:none;background:var(--brand-soft);border:none;border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer}
+@media (max-width:860px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;gap:.1rem;display:none;
+    box-shadow:0 10px 20px rgba(20,40,80,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .6rem}
+  .nav-actions .btn-ghost{display:none}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#0f3a86 0%,#1f6feb 55%,#3f8cff 100%);
+  color:#fff;padding:clamp(2.4rem,7vw,4.6rem) 0 clamp(2.6rem,7vw,5rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero p.lead{color:#dce9ff;font-size:1.05rem;max-width:38em}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem}
+.badge{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);padding:.28rem .75rem;border-radius:999px;font-size:.85rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-cta .btn-white{background:#fff;color:var(--brand-dark)}
+.hero-cta .btn-white:hover,.hero-cta .btn-white:focus{background:#eaf2ff;text-decoration:none}
+.hero-cta .btn-line{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+.hero-cta .btn-line:hover,.hero-cta .btn-line:focus{background:rgba(255,255,255,.12);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.step{display:flex;gap:.7rem;align-items:flex-start;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.92rem;color:#e8f1ff}
+.step:last-child{border-bottom:none}
+.step .num{flex:0 0 24px;height:24px;border-radius:50%;background:#fff;color:var(--brand-dark);font-weight:700;display:grid;place-items:center;font-size:.8rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+
+/* section base */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head .eyebrow{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.3rem}
+.section-head p{color:var(--ink-3);margin:0}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(24,50,102,.14);border-color:#bcd4fa}
+.card h3{color:var(--ink);margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon-badge{width:42px;height:42px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem}
+
+/* content list */
+.article-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+@media (max-width:900px){.article-list{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.article-list{grid-template-columns:1fr}}
+.article-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.article-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(24,50,102,.14)}
+.article-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:1rem;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.78rem;padding:.15rem .6rem;border-radius:999px;margin-bottom:.5rem;align-self:flex-start}
+.article-card h3{font-size:1.02rem;margin-bottom:.35rem}
+.article-card p{color:var(--ink-3);font-size:.9rem;margin-bottom:.8rem;flex:1}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--ink-3);border-top:1px solid var(--line);padding-top:.6rem;gap:.5rem;flex-wrap:wrap}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;cursor:pointer;font:inherit;
+  font-size:.82rem;padding:.2rem .6rem;color:var(--ink-2);transition:background .18s,color .18s,border-color .18s;
+}
+.like-btn:hover{border-color:#bcd4fa;color:var(--brand-dark)}
+.like-btn.liked{background:#fff0e9;border-color:var(--accent);color:#c2410c}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+  font:inherit;font-size:.9rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:#bcd4fa;color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-hint{display:none;color:var(--ink-3);font-size:.95rem;padding:1rem;background:#fff;border:1px dashed var(--line);border-radius:12px}
+.empty-hint.show{display:block}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:600;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .2s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;color:var(--ink-2);font-size:.95rem}
+.faq-a div{padding:0 1.1rem 1rem}
+.faq-item.open .faq-a{max-height:360px}
+
+/* steps table */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:.9rem 1.1rem;color:var(--ink-2);font-size:.95rem;
+}
+.timeline li strong{color:var(--ink)}
+
+/* notice */
+.notice{
+  background:#fff8f3;border:1px solid #ffd7c2;border-radius:var(--radius);
+  padding:1.2rem 1.3rem;color:#7c3f18;font-size:.95rem;
+}
+.notice strong{color:#b3470f}
+
+/* footer */
+.site-footer{background:#0f2444;color:#c8d6ee;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c8d6ee}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#93a8c8;display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;display:none;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,111,235,.4);
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-dark)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+  background:#132033;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);border:0}
+.inline-note{font-size:.88rem;color:var(--ink-3)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="m豆传媒首页">
+      <span class="dot" aria-hidden="true">m</span>
+      <span>m豆传媒</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">平台介绍</a></li>
+        <li><a href="#access">入口指引</a></li>
+        <li><a href="#content">内容分类</a></li>
+        <li><a href="#pick">精选推荐</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#notice">使用须知</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#access">网页入口</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>m豆传媒的免费版在线看网页入口</h1>
+        <p class="lead">m豆传媒致力于为观众提供清晰、稳定的网页端浏览体验。本页整理免费版在线看的网页入口说明、内容分类与访问须知，帮助你在电脑与手机上快速找到官方页面，浏览影视短片、生活纪实与创作花絮等栏目内容。</p>
+        <div class="badges">
+          <span class="badge">网页端直访</span>
+          <span class="badge">免费版说明</span>
+          <span class="badge">分类清晰</span>
+          <span class="badge">移动端适配</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-white" href="#access">查看入口指引</a>
+          <a class="btn btn-line" href="#content">浏览内容分类</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="访问步骤速览">
+        <h3>三步找到免费版网页入口</h3>
+        <div class="step"><span class="num">1</span><span>确认访问的是官方说明页，认准品牌名称与页面结构。</span></div>
+        <div class="step"><span class="num">2</span><span>在入口指引中选择网页版，无需额外安装客户端。</span></div>
+        <div class="step"><span class="num">3</span><span>按分类浏览内容，免费版可查看公开栏目与部分短片。</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">平台介绍</div>
+        <h2>了解 m豆传媒免费版网页端</h2>
+        <p>m豆传媒以短片与轻量纪实内容为核心，网页版强调打开即看、分类清楚、操作简单。免费版在保留基础浏览体验的同时，让用户先了解内容风格，再决定是否深入使用。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>网页即开即用</h3>
+          <p>m豆传媒的免费版在线看网页入口以浏览器为载体，无需下载独立程序。打开页面后即可浏览栏目导航、内容简介与公开片段，适合临时访问与移动场景。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>内容分类清楚</h3>
+          <p>页面按短片、纪实、创作花絮、生活记录等方向分区，每个栏目附有简短说明。用户可以按兴趣逐步浏览，减少在无关内容上停留的时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>免费版边界明确</h3>
+          <p>免费版主要提供公开栏目与部分内容的浏览权限，付费栏目会以文字标注区分。页面会在醒目位置提示当前可看范围，避免误点与误解。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">04</div>
+          <h3>移动端优先设计</h3>
+          <p>网页入口采用响应式布局，手机、平板与桌面浏览器均可正常显示。导航在窄屏下自动折叠，按钮尺寸适合手指点击，阅读体验更顺畅。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">05</div>
+          <h3>访问稳定优先</h3>
+          <p>页面结构轻量，图片按需加载，减少等待时间。遇到网络波动时，建议刷新页面或切换网络环境后再次访问官方入口说明。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">06</div>
+          <h3>信息更新及时</h3>
+          <p>栏目简介与入口说明会随版本调整同步更新，页面标注更新时间，方便用户判断信息是否有效。建议优先参考最新日期的说明内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="access" style="background:#eef4fe">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">入口指引</div>
+        <h2>免费版在线看网页入口怎么找</h2>
+        <p>寻找 m豆传媒的免费版在线看网页入口，核心是辨别官方页面并理解免费版权限。以下步骤适用于电脑与手机浏览器，按顺序操作即可。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ol class="timeline">
+            <li><strong>第一步：确认品牌标识。</strong>官方页面顶部会显示 m豆传媒品牌名称与统一图标，页面结构整洁，导航栏目固定，不会有大量遮挡式弹窗。</li>
+            <li><strong>第二步：进入网页版通道。</strong>在入口说明中选择“网页版”或“在线浏览”，系统会直接在当前浏览器打开，无需额外安装任何程序。</li>
+            <li><strong>第三步：查看免费栏目。</strong>进入后先浏览公开分类，免费版内容通常带有“免费”标识。部分栏目仅展示简介，属于正常权限划分。</li>
+            <li><strong>第四步：按需收藏页面。</strong>可将说明页加入浏览器书签，下次访问更快捷。注意不要将来源不明的第三方跳转页当作官方入口。</li>
+            <li><strong>第五步：遇到异常先返回说明页。</strong>若页面加载缓慢或内容显示不完整，返回本说明页刷新，或更换网络后重试。</li>
+          </ol>
+        </div>
+        <div>
+          <div class="card" style="height:100%">
+            <h3>访问小贴士</h3>
+            <p>1. 优先使用常见浏览器的最新版本，兼容性更好。</p>
+            <p>2. 手机端建议开启竖屏浏览，导航折叠后可随时展开。</p>
+            <p>3. 免费版页面不要求填写敏感个人信息，遇到此类要求应提高警惕。</p>
+            <p>4. 页面内的栏目说明文字可帮助你判断内容方向，先读简介再点击更高效。</p>
+            <p>5. 建议在稳定网络环境下访问，减少图片加载等待。</p>
+            <p class="inline-note">以上为网页入口使用说明，具体可看范围以页面实际标注为准。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="content">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">内容分类</div>
+        <h2>m豆传媒网页版的内容方向</h2>
+        <p>m豆传媒的内容以短时长为特点，强调节奏与画面。免费版网页入口中，公开栏目覆盖以下方向，点击分类标签可快速筛选下方精选卡片。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="short">影视短片</button>
+        <button class="chip" data-filter="doc">生活纪实</button>
+        <button class="chip" data-filter="behind">创作花絮</button>
+        <button class="chip" data-filter="city">城市记录</button>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article-card" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="m豆传媒影视短片栏目页面示意图" loading="lazy">
+          <div class="article-body">
+            <span class="tag">影视短片</span>
+            <h3>短片栏目的叙事节奏</h3>
+            <p>短片以十分钟内的完整叙事为主，镜头语言简洁，适合在网页端快速浏览。栏目简介会说明题材方向，方便选择。</p>
+            <div class="meta">
+              <span>更新：2026-11-28</span>
+              <button class="like-btn" data-likes="128">♡ 128</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="m豆传媒生活纪实栏目拍摄场景示意图" loading="lazy">
+          <div class="article-body">
+            <span class="tag">生活纪实</span>
+            <h3>纪实内容的观察视角</h3>
+            <p>生活纪实栏目关注日常场景与人物状态，画面朴素，旁白克制。网页版会提供内容简介，便于判断是否感兴趣。</p>
+            <div class="meta">
+              <span>更新：2026-11-25</span>
+              <button class="like-btn" data-likes="96">♡ 96</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="behind">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="m豆传媒创作花絮栏目幕后工作示意图" loading="lazy">
+          <div class="article-body">
+            <span class="tag">创作花絮</span>
+            <h3>花絮里的制作细节</h3>
+            <p>创作花絮记录拍摄准备、现场沟通与后期整理的过程，帮助观众了解内容是如何完成的，属于免费版常见公开栏目。</p>
+            <div class="meta">
+              <span>更新：2026-11-21</span>
+              <button class="like-btn" data-likes="74">♡ 74</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="city">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="m豆传媒城市记录栏目街景示意图" loading="lazy">
+          <div class="article-body">
+            <span class="tag">城市记录</span>
+            <h3>城市记录的画面选择</h3>
+            <p>城市记录以街道、建筑与公共空间为背景，强调环境与人的关系。页面内会标注拍摄主题，方便按兴趣浏览。</p>
+            <div class="meta">
+              <span>更新：2026-11-18</span>
+              <button class="like-btn" data-likes="112">♡ 112</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="m豆传媒短片画面构图示意图" loading="lazy">
+          <div class="article-body">
+            <span class="tag">影视短片</span>
+            <h3>画面构图的取舍</h3>
+            <p>短片栏目在构图上偏好简洁背景与明确主体，减少多余元素干扰。网页版缩略图也遵循同样原则，浏览更直观。</p>
+            <div class="meta">
+              <span>更新：2026-11-14</span>
+              <button class="like-btn" data-likes="88">♡ 88</button>
+            </div>
+          </div>
+        </article>
+        <article class="article-card" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="m豆传媒纪实栏目人物访谈示意图" loading="lazy">
+          <div class="article-body">
+            <span class="tag">生活纪实</span>
+            <h3>访谈片段的呈现方式</h3>
+            <p>访谈片段保留自然对话节奏，字幕简洁清晰。免费版可查看部分片段，完整内容以页面权限标注为准。</p>
+            <div class="meta">
+              <span>更新：2026-11-09</span>
+              <button class="like-btn" data-likes="63">♡ 63</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">当前分类暂无内容，可切换其他分类查看。</p>
+    </div>
+  </section>
+
+  <section id="pick" style="background:#eef4fe">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">精选推荐</div>
+        <h2>免费版网页端值得先看的栏目</h2>
+        <p>初次访问 m豆传媒的免费版在线看网页入口，建议从公开栏目中选择短时长、信息密度适中的内容，先熟悉页面结构与播放方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>入门首选：创作花絮</h3>
+          <p>花絮类内容门槛低、节奏轻，适合了解 m豆传媒的拍摄风格与团队分工。免费版中该类栏目开放比例较高，适合作为第一次浏览的起点。</p>
+        </article>
+        <article class="card">
+          <h3>次选：城市记录</h3>
+          <p>城市记录画面信息丰富，不依赖连续剧情，随时打开都能看懂。对于想快速判断内容调性的用户，是性价比较高的选择。</p>
+        </article>
+        <article class="card">
+          <h3>进阶：影视短片</h3>
+          <p>短片栏目完整度高，适合时间充裕时观看。建议先在网页版浏览简介与缩略图，再选择具体内容，减少反复切换。</p>
+        </article>
+        <article class="card">
+          <h3>浏览建议</h3>
+          <p>网页端一次打开内容不宜过多，避免多标签同时加载造成卡顿。看完一个栏目再返回分类页，体验更稳定。</p>
+        </article>
+        <article class="card">
+          <h3>收藏与回访</h3>
+          <p>可把本入口说明页加入书签，下次直接查看最新栏目说明。遇到版本更新时，页面更新时间会提示信息是否最新。</p>
+        </article>
+        <article class="card">
+          <h3>分享与反馈</h3>
+          <p>遇到页面问题可点击分享按钮复制当前说明页链接，方便在设备间切换查看。页面本身不收集额外个人信息。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn">获取分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">常见问题</div>
+        <h2>关于免费版网页入口的常见疑问</h2>
+        <p>以下问题整理自用户对 m豆传媒免费版在线看网页入口的常见关注点，点击问题即可展开查看说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费版和完整版在网页端有什么区别？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>免费版主要开放公开栏目与部分短片片段，完整版包含更多分类与更长内容。网页端会在栏目上以文字标注权限范围，浏览时留意标识即可，不需要额外判断。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页入口需要下载软件吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>不需要。m豆传媒的免费版在线看网页入口以浏览器为访问方式，电脑和手机均可直接打开。若遇到要求下载未知程序的页面，建议先返回本说明页核对入口。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上访问会不会显示不全？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>网页端采用响应式布局，窄屏下导航会自动折叠，点击菜单按钮即可展开。正文与图片按屏幕宽度缩放，正常情况下不会出现横向溢出。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面加载慢应该怎么处理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>先检查网络是否稳定，可尝试切换移动数据与无线网络。其次关闭多余标签页，减少同时在加载的内容数量。若仍无改善，稍后重新访问入口说明页。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何确认自己访问的是官方页面？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>官方页面具有统一的品牌名称、清晰的栏目结构与规范的说明文字。若页面存在大量无关弹窗、索取敏感信息或强制跳转，应停止操作并返回本说明页重新进入。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费版内容会更新吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><div>公开栏目会随版本调整同步更新，页面更新时间可作为参考。建议定期回到本入口说明页查看最新介绍，避免使用过期信息。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notice" style="background:#eef4fe">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">使用须知</div>
+        <h2>访问 m豆传媒网页入口的注意事项</h2>
+        <p>为了获得稳定的浏览体验，请在访问前后留意以下事项。这些提醒适用于 m豆传媒的免费版在线看网页入口及相关说明页面。</p>
+      </div>
+      <div class="grid-2">
+        <div class="notice">
+          <p><strong>认准入口来源。</strong>通过本说明页或其他官方渠道进入，避免点击来源不明的短链与广告跳转。官方页面不会以夸张弹窗催促操作。</p>
+          <p><strong>保护个人信息。</strong>正常浏览公开栏目不需要提供身份证号、银行卡号等敏感信息。遇到此类索取应立即退出。</p>
+          <p><strong>合理安排时间。</strong>短片内容容易连续浏览，建议设定观看时长，注意用眼休息，保持良好作息。</p>
+        </div>
+        <div class="notice">
+          <p><strong>遵守页面规则。</strong>网页端内容仅限个人浏览，请勿用于二次传播、录制转售等用途，尊重创作团队劳动成果。</p>
+          <p><strong>反馈问题渠道。</strong>若发现栏目显示异常或入口说明有误，可通过页面提供的反馈入口说明情况，帮助后续版本改进。</p>
+          <p><strong>以页面标注为准。</strong>免费版可看范围、栏目数量等内容会随版本调整，本页文字为使用说明，具体以实际页面显示为准。</p>
+        </div>
+      </div>
+      <p class="inline-note" style="margin-top:1.2rem">页面更新时间：2026 年 12 月 3 日 · 内容为 m豆传媒免费版网页入口使用说明</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>m豆传媒</h3>
+        <p style="font-size:.92rem;color:#a9bcd8">m豆传媒免费版在线看网页入口说明页，提供网页端访问方式、栏目分类与使用须知，帮助用户清晰了解可看范围与浏览流程。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#access">入口指引</a></li>
+          <li><a href="#content">内容分类</a></li>
+          <li><a href="#pick">精选推荐</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li><a href="#top">m豆传媒的免费版在线看网页入口</a></li>
+          <li><a href="#access">m豆传媒免费版</a></li>
+          <li><a href="#access">免费版在线看</a></li>
+          <li><a href="#notice">网页入口说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 m豆传媒 网页入口说明页</span>
+      <span>内容为使用指引，具体以官方页面显示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(menuToggle && navLinks){
+    menuToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 860){
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + count;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#articleList .article-card');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = filter === 'all' || card.getAttribute('data-cat') === filter;
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      if(emptyHint){
+        emptyHint.classList.toggle('show', visible === 0);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ showToast('链接已复制，可分享给他人'); }
+      function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }catch(e){ fail(); }
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: 'm豆传媒免费版在线看网页入口说明',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('可长按或点击“复制本页链接”分享');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "m豆传媒",
+  "alternateName": "m豆传媒的免费版在线看网页入口",
+  "url": "https://example.com/",
+  "description": "m豆传媒免费版在线看网页入口说明页，介绍网页端访问方式、栏目分类与使用须知。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "m豆传媒"
+  }
+}
+</script>
+
+</body>
+</html>
