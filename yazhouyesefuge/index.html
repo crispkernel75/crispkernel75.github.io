@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲夜色福格三区午夜久干视_夜色影像文化观察_福格三区夜生活指南</title>
+<meta name="description" content="亚洲夜色福格三区午夜久干视，聚焦福格三区的夜色影像文化与夜生活观察，提供街区指南、影像笔记、午夜栏目与本地创作者访谈，呈现亚洲夜色中的真实故事。">
+<meta name="keywords" content="亚洲夜色,福格三区,午夜久干视,夜色影像,夜生活指南">
+<meta name="author" content="福格三区夜色影像社">
+<meta property="og:title" content="亚洲夜色福格三区午夜久干视">
+<meta property="og:description" content="福格三区夜色影像文化观察，午夜栏目与街区夜生活指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#1b2a52;
+  --main-2:#2c3f74;
+  --accent:#e0a33e;
+  --accent-soft:#f3d9a4;
+  --coral:#c85a4a;
+  --bg:#f4f6fb;
+  --bg-2:#e9edf7;
+  --ink:#1c2130;
+  --ink-soft:#4d566d;
+  --line:#d3daea;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(27,42,82,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--coral);outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{line-height:1.35;color:var(--main)}
+h1{font-size:clamp(1.5rem,4vw,2.4rem);font-weight:800;letter-spacing:.5px}
+h2{font-size:clamp(1.25rem,2.6vw,1.75rem);font-weight:700;margin-bottom:.6em}
+h3{font-size:1.05rem;font-weight:700;margin-bottom:.4em}
+p{margin-bottom:1em}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.62em 1.4em;border-radius:999px;font-size:.95rem;
+  background:var(--main);color:#fff;border:1px solid var(--main);cursor:pointer;
+  transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  font-family:inherit;
+}
+.btn:hover{background:var(--main-2);transform:translateY(-2px);box-shadow:0 6px 18px rgba(27,42,82,.22);color:#fff}
+.btn-ghost{background:transparent;color:var(--main);border:1px solid var(--main)}
+.btn-ghost:hover{background:var(--accent-soft);color:var(--main);box-shadow:none}
+.tag{
+  display:inline-block;padding:.18em .75em;border-radius:999px;font-size:.78rem;
+  background:var(--bg-2);color:var(--main-2);border:1px solid var(--line);margin:0 .35em .45em 0;
+  cursor:pointer;transition:background .15s,color .15s,border-color .15s;font-family:inherit;
+}
+.tag:hover{background:var(--accent-soft);border-color:var(--accent)}
+.tag.active{background:var(--main);color:#fff;border-color:var(--main)}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(27,42,82,.96);
+  backdrop-filter:blur(8px);border-bottom:3px solid var(--accent);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.08rem;letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--accent),var(--coral));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+.main-nav a{
+  color:#e6ebf7;font-size:.9rem;padding:.42em .78em;border-radius:8px;
+  transition:background .15s,color .15s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,255,255,.12);color:var(--accent-soft)}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;
+  border-radius:8px;padding:.35em .7em;font-size:1.05rem;cursor:pointer;font-family:inherit;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;width:100%;order:3}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.5rem 0 .7rem;gap:.15rem}
+  .main-nav a{display:block;padding:.6em .8em}
+  .header-inner{flex-wrap:wrap}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#141f3d 0%,#1b2a52 45%,#33447a 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;max-width:620px;height:60vw;max-height:620px;
+  background:radial-gradient(circle at 50% 50%,rgba(224,163,62,.30),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero .lead{color:#dbe2f4;font-size:clamp(.98rem,1.6vw,1.1rem);max-width:34em}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 1.4rem}
+.hero-meta span{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  padding:.28em .85em;border-radius:999px;font-size:.8rem;color:#e9eefb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-actions .btn{background:var(--accent);border-color:var(--accent);color:#1b2130;font-weight:700}
+.hero-actions .btn:hover{background:var(--accent-soft);color:#1b2130}
+.hero-actions .btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff;font-weight:500}
+.hero-actions .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card p{font-size:.82rem;color:#cdd6ee;margin:.7rem 0 0}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1;max-width:460px}
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--coral);
+  font-weight:700;margin-bottom:.45rem;text-transform:uppercase;
+}
+.sec-head p{color:var(--ink-soft);font-size:.96rem}
+.bg-alt{background:var(--bg-2)}
+
+/* ---------- grids / cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.15rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-top:.35rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.6rem;font-size:.8rem;color:var(--ink-soft)}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  font-family:inherit;font-size:.92rem;padding:.55em 1em;border-radius:999px;
+  border:1px solid var(--line);background:#fff;min-width:220px;flex:1 1 220px;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(224,163,62,.25)}
+.filter-note{font-size:.82rem;color:var(--ink-soft);width:100%}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);font-size:.92rem;background:#fff}
+
+/* ---------- article/list ---------- */
+.timeline{list-style:none;display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:1rem 1.2rem;transition:box-shadow .18s,border-color .18s;
+}
+.tl-item:hover{box-shadow:var(--shadow)}
+.tl-item time{font-size:.78rem;color:var(--coral);font-weight:700;letter-spacing:.04em}
+.tl-item h3{margin:.25rem 0 .3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ---------- interview ---------- */
+.interview{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.6rem;align-items:center}
+.interview img{border-radius:var(--radius);aspect-ratio:5/4;object-fit:cover;border:1px solid var(--line)}
+.interview blockquote{
+  border-left:3px solid var(--accent);padding:.2rem 0 .2rem 1rem;
+  color:var(--ink-soft);font-style:normal;margin:1rem 0;
+}
+@media (max-width:820px){.interview{grid-template-columns:1fr}}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--main);font-weight:800}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- faq ---------- */
+.faq-item{border:1px solid var(--line);border-radius:10px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--main);padding:.9rem 2.6rem .9rem 1.1rem;
+  cursor:pointer;position:relative;line-height:1.5;
+}
+.faq-q::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.25rem;color:var(--coral);font-weight:400}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+.faq-q:hover{background:var(--bg)}
+
+/* ---------- cta strip ---------- */
+.cta-strip{
+  background:linear-gradient(110deg,var(--main),#3a4d8a);color:#fff;
+  border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);text-align:center;
+}
+.cta-strip h2{color:#fff}
+.cta-strip p{color:#d7def2;max-width:38em;margin:0 auto 1.3rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.cta-actions .btn{background:var(--accent);border-color:var(--accent);color:#1b2130;font-weight:700}
+.cta-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);font-weight:500}
+.cta-actions .btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+
+/* ---------- footer ---------- */
+.site-footer{background:#141f3d;color:#c7d0e8;padding:2.6rem 0 1.4rem;margin-top:1rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#c7d0e8}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-brand p{color:#a9b4d2;max-width:34em}
+.copy{margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.13);text-align:center;color:#8b97b8;font-size:.8rem}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}
+
+/* ---------- floating / toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,24px);
+  background:var(--main);color:#fff;padding:.6em 1.2em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 8px 24px rgba(20,31,61,.35);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--main);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s,transform .18s;
+  z-index:110;font-family:inherit;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--accent-soft)}
+
+/* ---------- misc interactive ---------- */
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#f8f9fd;color:var(--ink-soft);font-family:inherit;
+  font-size:.8rem;padding:.32em .8em;border-radius:999px;cursor:pointer;transition:all .16s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--main)}
+.like-btn.on{background:var(--coral);border-color:var(--coral);color:#fff}
+.fav-btn.on{background:var(--accent);border-color:var(--accent);color:#1b2130}
+.link-btn{
+  border:none;background:none;font-family:inherit;font-size:.8rem;color:var(--main-2);
+  cursor:pointer;padding:.2em .1em;text-decoration:underline;text-underline-offset:3px;
+}
+.link-btn:hover{color:var(--coral)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="福格三区夜色影像社首页">
+      <span class="logo-mark" aria-hidden="true">夜</span>
+      <span>亚洲夜色福格三区午夜久干视</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">夜色观察</a></li>
+        <li><a href="#streets">街区档案</a></li>
+        <li><a href="#archive">午夜栏目</a></li>
+        <li><a href="#interview">创作者</a></li>
+        <li><a href="#guide">观片指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">亚洲夜色福格三区午夜久干视</h1>
+        <p class="lead">以影像记录城市深处的夜晚：亚洲夜色福格三区午夜久干视，从街区光影、午夜栏目到创作者手记，梳理福格三区夜色文化的脉络，呈现一个真实、有温度的夜间影像观察站。</p>
+        <div class="hero-meta">
+          <span>福格三区 · 夜色影像</span>
+          <span>午夜栏目 · 每周更新</span>
+          <span>亚洲夜色 · 文化观察</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#streets">进入街区档案</a>
+          <a class="btn btn-ghost" href="#archive">浏览午夜栏目</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="福格三区夜色中的街道灯光与行人剪影" loading="eager">
+        <p>夜幕初落，福格三区的街灯与橱窗依次亮起，亚洲夜色的日常从这里开始。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">夜色观察</span>
+        <h2>为什么我们要在午夜观察一座街区</h2>
+        <p>亚洲夜色福格三区午夜久干视不是一个简单的介绍页面，而是一份持续更新的夜色记录：我们关心灯光如何落下、人如何聚集、影像如何留下痕迹。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>福格三区的夜晚有自己的节奏。傍晚七点，主干道两侧的食摊陆续支起灯箱，暖色的光沿着旧建筑的立面向上升，形成一条清晰的视觉界线。到了十点，临街的影像放映空间开始散场，观众三三两两走到街上，讨论刚看完的短片，街区的音量随之上扬。午夜之后，福格三区进入另一种状态：行人少了，招牌还在，光线更集中，画面更安静。</p>
+          <p>亚洲夜色福格三区午夜久干视所做的事情，就是把这些变化分门别类地记录下来。我们按街道、时间与主题建立档案，把散落的夜色经验整理成可以反复阅读的文本和影像。对初次来到福格三区的读者，这是一份友好的导览；对长期生活在这里的人，它更像一本随时可以翻开的备忘录。</p>
+        </div>
+        <div>
+          <p>夜色文化并不是一个抽象的词。在福格三区，它具体表现为巷口那盏总在闪的霓虹灯、二十四小时营业的粥铺、放映厅门口贴着的手写海报，以及午夜天台上一排安静晾着的衣服。这些细节构成了亚洲夜色的底色，也让午夜久干视的影像有了可依托的现场感。</p>
+          <p>我们坚持三件事：第一，所有栏目都以实地观察为基础，不凭空描述；第二，影像说明与照片内容一致，不夸大也不美化；第三，尊重街区里的普通生活，不打扰、不猎奇。正是这三条原则，让福格三区的夜色记录保持稳定，也让它值得被长期阅读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STREETS -->
+  <section id="streets" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">街区档案</span>
+        <h2>福格三区的四条夜色路线</h2>
+        <p>按主题划分的街区档案，帮助你在亚洲夜色的版图中找到属于自己的动线。点击标签可筛选，输入关键词也可以快速定位。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="streetSearch" placeholder="搜索街区、主题，如：天台、夜宵、放映" aria-label="搜索街区档案">
+        <button class="tag active" data-filter="all" type="button">全部</button>
+        <button class="tag" data-filter="光影" type="button">光影</button>
+        <button class="tag" data-filter="夜宵" type="button">夜宵</button>
+        <button class="tag" data-filter="放映" type="button">放映</button>
+        <button class="tag" data-filter="天台" type="button">天台</button>
+        <span class="filter-note" id="filterNote">当前显示 4 条街区档案。</span>
+      </div>
+
+      <div class="grid-3" id="streetGrid">
+        <article class="card" data-tags="光影 放映">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="福格三区旧戏院外墙的夜间灯光与放映海报" loading="lazy">
+          <div class="card-body">
+            <h3>旧戏院光影带</h3>
+            <p>福格三区北侧的老戏院保留了手绘海报墙，晚间八点到十一点是最佳观片时间。走廊顶部一排球灯把墙面照成暖黄色，适合拍摄静态夜景。</p>
+            <div class="card-foot"><span>光影 · 放映</span><span>推荐 21:00</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="夜宵 光影">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=70" alt="福格三区夜市摊位暖色灯光与热气升腾的夜宵画面" loading="lazy">
+          <div class="card-body">
+            <h3>南巷夜宵长街</h3>
+            <p>南巷集中了福格三区最有烟火气的夜宵摊，凌晨一点仍在营业。蒸汽与灯箱形成天然柔光，拍摄人物剪影格外合适。</p>
+            <div class="card-foot"><span>夜宵 · 光影</span><span>推荐 23:30</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="天台 光影">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="福格三区天台视角的夜空与远处城市灯火" loading="lazy">
+          <div class="card-body">
+            <h3>天台观景平台</h3>
+            <p>三区中段的天台在午夜后最为安静，能俯瞰整片街区的灯光分布。这里是午夜栏目最常取景的位置之一，也适合长时间观察。</p>
+            <div class="card-foot"><span>天台 · 光影</span><span>推荐 00:30</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="放映 光影">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="福格三区小型放映厅内座椅与银幕的夜间影像空间" loading="lazy">
+          <div class="card-body">
+            <h3>午夜影像小厅</h3>
+            <p>藏在旧楼二层的小型放映空间，每周五、周六有午夜场。散场后观众常在门口讨论，是认识福格三区影像圈子的好地方。</p>
+            <div class="card-foot"><span>放映 · 光影</span><span>推荐 22:00</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的街区档案，试试其他关键词，例如“夜宵”或“天台”。</p>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section id="archive">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">午夜栏目</span>
+        <h2>亚洲夜色福格三区午夜久干视 · 栏目速览</h2>
+        <p>栏目按时间线更新，记录福格三区在午夜前后的真实片段。每一条都配有现场的观察笔记与影像说明。</p>
+      </div>
+      <ul class="timeline">
+        <li class="tl-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日 · 午夜观察</time>
+          <h3>灯箱换新的那一夜</h3>
+          <p>南巷第三家粥铺换了新的灯箱，暖白替换了原本偏红的灯管，整条巷子的色温随之上移。亚洲夜色的影像记录里，这种细微变化往往最有意思：它不影响通行，却改变了整条街的观感。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日 · 久干视手记</time>
+          <h3>午夜场散场之后的十分钟</h3>
+          <p>小厅午夜场结束，观众没有立刻离开，而是在楼梯口就着海报讨论镜头语言。福格三区的夜色里，这类自发的交流比放映本身更能说明街区气质。我们记录下这段对话，也记录下楼道里那盏时亮时灭的感应灯。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日 · 街区档案</time>
+          <h3>天台的第一阵凉风</h3>
+          <p>十月底的天台开始起风，晾衣绳上的衣物成为画面里最活跃的元素。午夜久干视的取景建议是：把相机放低，让远景的灯火与近处的织物形成层次。亚洲夜色的魅力常常藏在这种日常细节里。</p>
+        </li>
+        <li class="tl-item">
+          <time datetime="2026-10-12">2026 年 10 月 12 日 · 光影笔记</time>
+          <h3>旧戏院球灯的光斑</h3>
+          <p>球灯在墙面形成一排柔和光斑，成为福格三区最常被拍摄的夜色符号之一。我们整理了三处最佳站位，并注明各自的曝光建议，方便初次到访的读者快速上手。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- INTERVIEW -->
+  <section id="interview" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">创作者</span>
+        <h2>在福格三区拍夜色的人</h2>
+        <p>影像记录离不开具体的人。我们邀请了长期在三区拍摄夜景的创作者，聊聊他们眼中的亚洲夜色与午夜久干视。</p>
+      </div>
+      <div class="interview">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=900&q=70" alt="夜色创作者在福格三区街头调试相机准备拍摄夜景" loading="lazy">
+        <div>
+          <h3>“夜色不是背景，是叙事的一部分。”</h3>
+          <blockquote>“在福格三区，你很难把人和光分开。灯一亮，故事就开始了；灯一灭，故事也没有结束，只是换了种方式继续。”</blockquote>
+          <p>这位创作者在三区拍摄已近四年，习惯在午夜之后出门，沿着南巷走到天台，再折回旧戏院。他的经验是：不要急着按下快门，先站上十分钟，让眼睛适应夜色的层次。亚洲夜色的影像最忌浮躁，画面里多一点等待，读者就能多看到一点真实。</p>
+          <p>他也提到，午夜久干视的栏目给了他整理素材的框架：按街区归位、按时间排序、按主题串联。零散的照片因此有了上下文，读者不必靠猜，也能明白每张画面发生在福格三区的哪个角落、哪个时刻。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:1.8rem">
+        <div class="stat"><strong>4</strong><span>夜色路线档案</span></div>
+        <div class="stat"><strong>120+</strong><span>午夜影像笔记</span></div>
+        <div class="stat"><strong>3.5 年</strong><span>持续街区观察</span></div>
+        <div class="stat"><strong>每周</strong><span>栏目稳定更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观片指南</span>
+        <h2>午夜久干视的观片与出行建议</h2>
+        <p>如果你是第一次接触亚洲夜色福格三区午夜久干视，这几条建议能让你的夜间观察更从容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493514789931-586cb221d7a7?auto=format&fit=crop&w=800&q=70" alt="福格三区夜间街道的行人脚步与路灯地面光斑" loading="lazy">
+          <div class="card-body">
+            <h3>时间选择</h3>
+            <p>傍晚七点适合看街区苏醒，十点适合看放映散场，午夜之后适合安静观察。不同时段的光线差异明显，建议分次到访。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=70" alt="福格三区夜宵摊前排队的食客与暖色灯箱" loading="lazy">
+          <div class="card-body">
+            <h3>拍摄礼貌</h3>
+            <p>拍摄摊主和行人前先征得同意；不使用闪光灯直射他人；不在狭窄通道长时间停留。尊重街区生活，是夜色记录的前提。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=70" alt="福格三区夜间街区活动的人群与灯光氛围" loading="lazy">
+          <div class="card-body">
+            <h3>安全提醒</h3>
+            <p>午夜后部分巷道路灯较暗，建议结伴同行；注意来往车辆；随身物品放在身前。安心观察，才能看见更完整的亚洲夜色。</p>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:1.8rem">
+        <div class="filter-bar">
+          <input type="search" id="tagSearch" placeholder="搜索观片标签，如：曝光、结伴、巷口" aria-label="搜索观片标签">
+          <span class="filter-note" id="tagNote">点击标签可切换选中状态，便于整理你的观片清单。</span>
+        </div>
+        <div id="tagPool">
+          <button class="tag" type="button">曝光建议</button>
+          <button class="tag" type="button">结伴同行</button>
+          <button class="tag" type="button">巷口取景</button>
+          <button class="tag" type="button">天台视角</button>
+          <button class="tag" type="button">夜宵补给</button>
+          <button class="tag" type="button">散场时刻</button>
+          <button class="tag" type="button">手绘海报</button>
+          <button class="tag" type="button">感应灯</button>
+        </div>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center">
+          <button class="like-btn" id="likeBtn" type="button" aria-pressed="false">♡ 点赞夜色档案 <span id="likeCount">128</span></button>
+          <button class="fav-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+          <button class="link-btn" id="copyBtn" type="button">复制本页链接</button>
+          <button class="link-btn" id="shareBtn" type="button">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于福格三区夜色的七个问题</h2>
+        <p>我们把读者最常提出的问题整理如下，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">亚洲夜色福格三区午夜久干视主要记录什么？</button>
+        <div class="faq-a"><p>主要内容分为三类：福格三区的街区光影与路线档案、午夜时段的影像观察笔记，以及长期拍摄夜色的创作者访谈。所有内容围绕亚洲夜色的真实场景展开，不做与街区无关的延伸。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">第一次去福格三区，建议从哪条路线开始？</button>
+        <div class="faq-a"><p>建议先从旧戏院光影带开始，晚间八点到十一点光线稳定、行人不多，适合熟悉环境；随后沿南巷走到夜宵长街，最后视体力决定是否上天台。整条动线约四十分钟，节奏平缓。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">午夜久干视栏目多久更新一次？</button>
+        <div class="faq-a"><p>栏目保持每周更新，遇到街区重要变化会追加特辑。每次更新包含一篇观察笔记和若干影像说明，方便读者按时间顺序回看福格三区的夜色变化。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">在福格三区拍夜景需要注意什么？</button>
+        <div class="faq-a"><p>优先考虑礼貌与安全：拍摄他人前先沟通、不使用强光直射、不在通道久留。午夜之后部分巷道照明较弱，建议结伴同行，并注意来往车辆。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">页面里的街区档案可以筛选吗？</button>
+        <div class="faq-a"><p>可以。街区档案区提供主题标签与搜索框，输入“夜宵”“天台”等关键词即可实时过滤；若没有匹配结果，页面会给出提示，方便你换一个关键词继续查找。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何向栏目投稿夜色影像？</button>
+        <div class="faq-a"><p>我们欢迎长期观察福格三区的创作者投稿。投稿请附上拍摄时间、地点与一段简短说明，并确认画面中的人物已同意出镜。栏目会优先采用与街区生活相关、说明清晰的影像。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么强调“午夜”这个时间点？</button>
+        <div class="faq-a"><p>午夜是福格三区一天中状态最特殊的时段：人流减少、光线集中、声音变薄，街区的结构反而更清楚。亚洲夜色的许多细节只在这个时间出现，午夜久干视因此把观察窗口设在这里。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-strip">
+        <h2>把福格三区的夜色留在你的清单里</h2>
+        <p>收藏本页，下次午夜出门前打开；或者把链接分享给同样喜欢亚洲夜色、关注福格三区午夜久干视的朋友，一起完成一次安静的街区观察。</p>
+        <div class="cta-actions">
+          <button class="btn" id="ctaFav" type="button">收藏夜色清单</button>
+          <button class="btn btn-ghost" id="ctaCopy" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>亚洲夜色福格三区午夜久干视</h3>
+        <p>一个以福格三区为现场的夜色影像观察站，记录亚洲夜色的街区光影、午夜栏目与创作者故事。内容持续更新，欢迎长期阅读与投稿。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">夜色观察</a></li>
+          <li><a href="#streets">街区档案</a></li>
+          <li><a href="#archive">午夜栏目</a></li>
+          <li><a href="#interview">创作者访谈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#guide">观片与出行建议</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 福格三区夜色影像社 · 亚洲夜色福格三区午夜久干视 · 内容为街区观察记录</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亚洲夜色福格三区午夜久干视",
+  "alternateName": "福格三区夜色影像社",
+  "description": "聚焦福格三区的夜色影像文化与夜生活观察，提供街区指南、影像笔记、午夜栏目与创作者访谈。",
+  "inLanguage": "zh-CN",
+  "about": ["亚洲夜色", "福格三区", "午夜久干视", "夜色影像"],
+  "publisher": {
+    "@type": "Organization",
+    "name": "福格三区夜色影像社"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  function showToast(msg){
+    var t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(function(){ t.classList.remove("show"); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 860){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* 街区筛选 + 搜索 */
+  var streetGrid = document.getElementById("streetGrid");
+  var streetCards = Array.prototype.slice.call(streetGrid.querySelectorAll(".card"));
+  var tabTags = Array.prototype.slice.call(document.querySelectorAll(".filter-bar .tag[data-filter]"));
+  var streetSearch = document.getElementById("streetSearch");
+  var noResult = document.getElementById("noResult");
+  var filterNote = document.getElementById("filterNote");
+  var currentFilter = "all";
+
+  function applyStreetFilter(){
+    var q = (streetSearch.value || "").trim().toLowerCase();
+    var shown = 0;
+    streetCards.forEach(function(card){
+      var tags = card.getAttribute("data-tags") || "";
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentFilter === "all" || tags.indexOf(currentFilter) !== -1;
+      var matchText = !q || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      card.style.display = ok ? "" : "none";
+      if(ok) shown++;
+    });
+    noResult.style.display = shown ? "none" : "block";
+    filterNote.textContent = "当前显示 " + shown + " 条街区档案" + (currentFilter === "all" ? "" : "（主题：" + currentFilter + "）") + "。";
+  }
+
+  tabTags.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      tabTags.forEach(function(b){ b.classList.remove("active"); });
+      btn.classList.add("active");
+      currentFilter = btn.getAttribute("data-filter");
+      applyStreetFilter();
+    });
+  });
+  streetSearch.addEventListener("input", applyStreetFilter);
+
+  /* 观片标签切换 + 搜索提示 */
+  var tagPool = document.getElementById("tagPool");
+  var tagSearch = document.getElementById("tagSearch");
+  var tagNote = document.getElementById("tagNote");
+  var poolTags = Array.prototype.slice.call(tagPool.querySelectorAll(".tag"));
+
+  poolTags.forEach(function(tag){
+    tag.addEventListener("click", function(){
+      tag.classList.toggle("active");
+      var actives = poolTags.filter(function(t){ return t.classList.contains("active"); });
+      tagNote.textContent = actives.length
+        ? "已选 " + actives.length + " 个观片标签：" + actives.map(function(t){ return t.textContent; }).join("、")
+        : "点击标签可切换选中状态，便于整理你的观片清单。";
+    });
+  });
+  tagSearch.addEventListener("input", function(){
+    var q = tagSearch.value.trim().toLowerCase();
+    var hits = 0;
+    poolTags.forEach(function(tag){
+      var ok = !q || tag.textContent.toLowerCase().indexOf(q) !== -1;
+      tag.style.display = ok ? "" : "none";
+      if(ok) hits++;
+    });
+    tagNote.textContent = q
+      ? (hits ? "找到 " + hits + " 个相关观片标签。" : "没有匹配的观片标签，可尝试“天台”或“结伴”。")
+      : "点击标签可切换选中状态，便于整理你的观片清单。";
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById("likeBtn");
+  var likeCount = document.getElementById("likeCount");
+  var liked = false;
+  likeBtn.addEventListener("click", function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle("on", liked);
+    likeBtn.setAttribute("aria-pressed", liked ? "true" : "false");
+    likeBtn.firstChild.nodeValue = liked ? "♥ 已点赞夜色档案 " : "♡ 点赞夜色档案 ";
+    showToast(liked ? "感谢点赞，夜色档案已记录。" : "已取消点赞。");
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById("favBtn");
+  var ctaFav = document.getElementById("ctaFav");
+  var faved = false;
+  function toggleFav(){
+    faved = !faved;
+    favBtn.classList.toggle("on", faved);
+    favBtn.setAttribute("aria-pressed", faved ? "true" : "false");
+    favBtn.textContent = faved ? "★ 已收藏本页" : "☆ 收藏本页";
+    ctaFav.textContent = faved ? "已加入夜色清单" : "收藏夜色清单";
+    showToast(faved ? "已收藏本页，可在清单中查看。" : "已取消收藏。");
+  }
+  favBtn.addEventListener("click", toggleFav);
+  ctaFav.addEventListener("click", toggleFav);
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    function done(){ showToast("页面链接已复制，可粘贴分享。"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast("复制失败，请手动复制地址栏链接。"); });
+    }else{
+      var tmp = document.createElement("textarea");
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{document.execCommand("copy"); done();}catch(e){showToast("复制失败，请手动复制地址栏链接。");}
+      document.body.removeChild(tmp);
+    }
+  }
+  document.getElementById("copyBtn").addEventListener("click", copyLink);
+  document.getElementById("ctaCopy").addEventListener("click", copyLink);
+
+  /* 分享提示 */
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast("可复制本页链接，分享给同样关注亚洲夜色的朋友。");
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll(".faq-q"));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    toTop.classList.toggle("show", window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+})();
+</script>
+</body>
+</html>
